@@ -126,41 +126,10 @@ const PLATFORM_LIMITS = [
 /* -------------------------------------------------------------------------- */
 
 const MORE_TOOLS = [
-  {
-    href: "/tools/word-counter",
-    name: "Word Counter",
-    desc: "count words and text length as you type.",
-  },
-  {
-    href: "/tools/sentence-counter",
-    name: "Sentence Counter",
-    desc: "count sentences and check sentence length.",
-  },
-  {
-    href: "/tools/reading-time",
-    name: "Reading Time Calculator",
-    desc: "estimate reading and speaking time.",
-  },
-  {
-    href: "/tools/keyword-density-checker",
-    name: "Keyword Density Checker",
-    desc: "check keyword frequency before publishing.",
-  },
-  {
-    href: "/tools/ai-text-cleaner",
-    name: "AI Text Cleaner",
-    desc: "remove unwanted formatting and text artifacts.",
-  },
-  {
-    href: "/tools/ai-token-counter",
-    name: "AI Token Counter",
-    desc: "count AI tokens and estimate model usage.",
-  },
-  {
-    href: "/tools/syllable-counter",
-    name: "Syllable Counter",
-    desc: "count syllables in words, sentences, and poems.",
-  },
+  { href: "/tools/word-counter", name: "Word Counter", desc: "Count words alongside the length of your text." },
+  { href: "/tools/reading-time", name: "Reading Time Calculator", desc: "Estimate how long your text takes to read or speak." },
+  { href: "/tools/ai-text-cleaner", name: "AI Text Cleaner", desc: "Clean unwanted formatting from copied or AI-generated text." },
+  { href: "/tools/invisible-character-detector", name: "Invisible Character Detector", desc: "Find hidden Unicode characters that can affect text length." },
 ]
 
 const RELATED_GUIDES = [
@@ -227,7 +196,7 @@ export default function SeoContent() {
         inline-flex items-center gap-2
         rounded-full
         border border-cyan-200
-        bg-cyan-70/80
+     bg-cyan-50/80
         px-3 py-1.5
         text-xs font-semibold
         text-cyan-700
@@ -537,38 +506,60 @@ export default function SeoContent() {
           </div>
         </section>
 
-        <section
-          className="space-y-4"
-          aria-labelledby="what-is-character-counter"
-        >
-          <h2
-            id="what-is-character-counter"
-            className={h2Class}
-          >
-            What Is a Character Counter?
-          </h2>
+        <section className="space-y-4" aria-labelledby="what-is-character-counter">
+  <h2 id="what-is-character-counter" className={h2Class}>
+    What Is a Character Counter?
+  </h2>
 
-          <p className={pClass}>
-            A <strong>character counter</strong> is an online tool that shows
-            how many characters are in your text as you type. This free
-            CountFlows Character Counter counts characters with spaces and
-            without spaces, words, sentences, paragraphs, Unicode characters,
-            emojis, hashtags, mentions, URLs, and more.
-          </p>
+  <p className={pClass}>
+    A <strong>character counter</strong> is an online tool that shows
+    how many characters are in your text as you type. This free
+    CountFlows Character Counter counts characters with spaces and
+    without spaces, words, sentences, paragraphs, Unicode characters,
+    emojis, hashtags, mentions, URLs, and more.
+  </p>
 
-          <p className={pClass}>
-            Paste your text into the box above and the{" "}
-            <strong>character count</strong> updates instantly. You can also
-            check the same text against social media, SEO, Google Ads, and SMS
-            limits without opening separate tools.
-          </p>
+  <p className={pClass}>
+    Paste your text into the box above and the{" "}
+    <strong>character count</strong> updates instantly. You can also
+    check the same text against social media, SEO, Google Ads, and SMS
+    limits without opening separate tools.
+  </p>
 
-          <p className={pClass}>
-            Everything is calculated directly in your browser. There is no
-            sign-up and no need to upload your text.
-          </p>
-        </section>
+  <p className={pClass}>
+    Everything is calculated directly in your browser. There is no
+    sign-up and no need to upload your text.
+  </p>
+</section>
 
+{/* HOW MANY CHARACTERS IN MY TEXT */}
+
+<section className="space-y-4" aria-labelledby="how-many-characters-in-text">
+  <h2 id="how-many-characters-in-text" className={h2Class}>
+    How Many Characters Are in My Text?
+  </h2>
+
+  <p className={pClass}>
+    Wondering how many characters are in your text? Simply type or
+    paste your content into the character counter above. The tool
+    instantly displays the total number of characters, including
+    spaces, along with a separate count excluding spaces.
+  </p>
+
+  <p className={pClass}>
+    For example, <strong>Hello</strong> contains 5 characters, while{" "}
+    <strong>Hello world</strong> contains 11 characters when the
+    space is included. Numbers, punctuation, and symbols also
+    contribute to the character count.
+  </p>
+
+  <p className={pClass}>
+    You can use the results to check writing assignments, social
+    media captions, messages, and other text with character limits.
+    For text containing emojis or combined Unicode characters,
+    the tool also provides additional counting measurements.
+  </p>
+</section>
         {/* ---------------------------------------------------------------- */}
         {/* WHAT THE UPDATED TOOL COUNTS                                     */}
         {/* ---------------------------------------------------------------- */}

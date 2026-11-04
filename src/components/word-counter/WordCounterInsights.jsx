@@ -101,7 +101,7 @@ export default function WordCounterInsights({ text, words, sentences }) {
                 )
               }
               aria-label="Word goal"
-              className="w-24 rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 outline-none focus:ring-2 focus:ring-cyan-500 dark:border-gray-600 dark:bg-gray-950 dark:text-gray-100"
+              className="min-h-[44px] w-28 max-w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900 outline-none focus:ring-2 focus:ring-cyan-500 dark:border-gray-600 dark:bg-gray-950 dark:text-gray-100"
             />
           </div>
 

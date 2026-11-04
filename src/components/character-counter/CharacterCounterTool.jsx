@@ -696,9 +696,9 @@ function analyzeText(value) {
     )
 
   const avgWordLength =
-    words.length > 0
-      ? charactersNoSpaces / words.length
-      : 0
+  words.length > 0
+    ? words.reduce((total, word) => total + getGraphemeSegments(word).length, 0) / words.length
+    : 0
 
   const readingMinutes =
     words.length > 0
@@ -1953,7 +1953,7 @@ export default function CharacterCounterTool() {
 
           <div
             className="
-              mt-4 flex flex-wrap gap-2
+             mt-4 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap
             "
           >
             <button

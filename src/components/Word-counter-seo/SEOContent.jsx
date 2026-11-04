@@ -1,7 +1,6 @@
 import Link from "next/link"
-
 const h2Class =
-  "mt-12 mb-5 text-2xl md:text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100"
+  "mb-4 mt-10 text-2xl font-bold tracking-tight text-gray-900 first:mt-0 dark:text-gray-100 sm:text-3xl md:mb-5"
 const pClass = "mb-6 leading-7 text-gray-600 dark:text-gray-400"
 const listClass =
   "mb-6 list-disc space-y-2.5 pl-6 leading-7 text-gray-600 dark:text-gray-400"
@@ -10,7 +9,7 @@ const linkClass =
 
 export default function SEOContent() {
   return (
-    <section className="mx-auto max-w-4xl rounded-2xl bg-gradient-to-b from-gray-50 to-cyan-100 px-4 py-14 dark:from-gray-900 dark:to-gray-800 md:px-8 md:py-16">
+    <section className="mx-auto max-w-4xl rounded-2xl bg-gradient-to-b from-gray-50 to-cyan-100 px-4 pb-12 pt-8 dark:from-gray-900 dark:to-gray-800 sm:px-6 sm:pt-10 md:px-8 md:pb-16 md:pt-12">
       <h2 className={h2Class}>How to Use This Free Online Word Counter</h2>
       <p className={pClass}>
         Paste a paragraph, essay, article, or document into the box above, or type
@@ -25,14 +24,25 @@ export default function SEOContent() {
         in your browser, so your draft does not need to be uploaded for analysis.
       </p>
 
-      <h2 className={h2Class}>How Many Words Are in This Paragraph?</h2>
-      <p className={pClass}>
-        Paste the paragraph into the text box above and read the <strong>Words</strong>{" "}
-        total. The counter also shows how many sentences and paragraphs it detects,
-        which is useful when you are checking one section instead of a full document. To
-        find how many words are in a sentence, paste only that sentence and the total
-        updates instantly.
-      </p>
+
+<h2 className={h2Class}>How Many Words Are in This Paragraph?</h2>
+
+<p className={pClass}>
+  Paste the paragraph into the text box above and read the <strong>Words</strong>{" "}
+  total. The counter also shows how many sentences and paragraphs it detects,
+  which is useful when you are checking one section instead of a full document.
+  To find how many words are in a sentence, paste only that sentence and the
+  total updates instantly.
+</p>
+
+<p className={pClass}>
+  If you are wondering how many words are in your text, you can paste a single
+  sentence, multiple paragraphs, or an entire essay. The word count checker
+  updates as you edit, helping you compare your draft against an assignment
+  limit or personal writing goal.
+</p>
+
+
 
       <h2 className={h2Class}>How Many Pages Is 1,000 Words?</h2>
       <p className={pClass}>
@@ -145,7 +155,14 @@ export default function SEOContent() {
       <h2 className={h2Class}>What This Word Counter Measures</h2>
       <ul className={listClass}>
         <li>Words, characters, sentences, and paragraphs in real time</li>
-        <li>Characters without spaces for stricter text limits</li>
+      <li>
+  Characters without spaces for stricter text limits. For more detailed
+  character analysis, use the{" "}
+  <Link href="/tools/character-counter" className={linkClass}>
+    Character Counter
+  </Link>
+  .
+</li>
         <li>A writing-goal progress tracker</li>
         <li>Average sentence length as a simple structural signal</li>
         <li>Top word frequency to help you spot repeated terms</li>

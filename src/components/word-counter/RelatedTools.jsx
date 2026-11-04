@@ -42,7 +42,7 @@ export default function RelatedTools() {
             <li key={tool.href}>
               <Link
                 href={tool.href}
-                className="group block rounded-xl border border-transparent p-3 transition hover:border-cyan-200 hover:bg-cyan-50 dark:hover:border-cyan-900 dark:hover:bg-cyan-950/30"
+               className="group block min-h-[64px] rounded-xl border border-transparent p-3 transition-colors hover:border-cyan-200 hover:bg-cyan-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 dark:hover:border-cyan-900 dark:hover:bg-cyan-950/30"
               >
                 <span className="flex items-center justify-between gap-2 text-sm font-semibold text-gray-900 dark:text-gray-100">
                   {tool.name}

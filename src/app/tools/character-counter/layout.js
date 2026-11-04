@@ -1,11 +1,11 @@
 // app/tools/character-counter/layout.js
 
 export const metadata = {
-  title: "Free Character Counter – With & Without Spaces | CountFlows",
+ title: "Character Counter Online - With & Without Spaces | CountFlows",
 
- description:
-    "Free character counter — count characters with and without spaces. Check Twitter/X, Instagram, LinkedIn, TikTok, SEO & SMS limits. No sign-up.",
 
+   description:
+  "Count characters online instantly, with and without spaces. Paste your text to check character count, words, Unicode, social media limits and SMS length.",
   alternates: {
     canonical: "https://countflows.com/tools/character-counter",
   },

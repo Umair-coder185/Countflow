@@ -23,7 +23,7 @@ const appSchema = {
   operatingSystem: "Any",
   inLanguage: "en-US",
   datePublished: "2026-05-20",
-  dateModified: "2026-08-17",
+  dateModified: "2026-11-04",
   author: {
     "@type": "Organization",
     name: "CountFlows",
@@ -164,7 +164,7 @@ export default function WordCounterPage() {
         </ol>
       </nav>
 
-      <section className="relative mx-auto max-w-5xl px-4 py-10 text-center md:px-8 md:py-12">
+      <section className="relative mx-auto max-w-5xl px-4 pb-8 pt-7 text-center sm:px-6 md:px-8 md:pb-10 md:pt-10">
         <h1 className="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100 md:text-5xl">
           Free Online <span className="text-cyan-500">Word Counter</span>
         </h1>
