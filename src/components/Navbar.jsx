@@ -45,6 +45,7 @@ const toolItems = [
   { href: "/tools/find-and-replace-text", label: "Find & Replace Text", icon: ReplaceAll },
   { href: "/tools/invisible-character-detector", label: "Invisible Character Detector", icon: ScanSearch },
   { href: "/tools/chatgpt-watermark-remover", label: "ChatGPT Watermark Remover", icon: ScanSearch },
+  {href : "/tools/chatgpt-to-word" , label : "ChatGPT to Word", icon : ScanSearch}
 ]
 
 const navItems = [

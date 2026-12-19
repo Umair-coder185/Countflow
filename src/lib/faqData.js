@@ -522,4 +522,65 @@ export const textRepeaterFAQs = [
 
 
 
-export { wordCounterFAQs, characterCounterFAQs, readingTimeFAQs, sentenceCounterFAQs , keywordDensityFAQs, caseConverterFAQs, aiTextCleanerFAQs, syllableCounterFAQs,aitokenCounterFAQs , removeLineBreaksFAQs, textRepeaterFAQs , textCompareFAQs}
+export const chatgptToWordFAQs = [
+  {
+    question: "How do I convert ChatGPT to Word for free?",
+    answer:
+      "Copy your ChatGPT response, paste it into the CountFlows ChatGPT to Word Converter, review the preview and click Download Word to save an editable DOCX file.",
+  },
+  {
+    question: "Can I convert ChatGPT to Word without losing formatting?",
+    answer:
+      "Yes. The converter preserves supported Markdown headings, bold text, italic text, lists, tables and code blocks. Complex formatting may require manual adjustments.",
+  },
+  {
+    question: "Can I convert ChatGPT equations into editable Word equations?",
+    answer:
+      "Yes. Supported LaTeX fractions, square roots, superscripts and subscripts convert into native Word equations. Unsupported expressions remain as LaTeX source text.",
+  },
+  {
+    question: "Is the ChatGPT to Word Converter free?",
+    answer:
+      "Yes. CountFlows provides free DOCX conversion without requiring registration, a paid subscription or a document watermark.",
+  },
+  {
+    question: "Can I export ChatGPT tables to Word?",
+    answer:
+      "Yes. Supported Markdown tables become editable Word tables with separate rows and cells that you can modify in Microsoft Word.",
+  },
+  {
+    question: "Can I convert Gemini, Claude and DeepSeek responses to Word?",
+    answer:
+      "Yes. The converter accepts compatible Markdown and plain text from ChatGPT, Gemini, Claude, DeepSeek and other AI assistants.",
+  },
+  {
+    question: "Can I open the converted Word document in Google Docs?",
+    answer:
+      "Yes. Upload the downloaded DOCX file to Google Drive and open it in Google Docs. Some equations and formatting may appear differently.",
+  },
+  {
+    question: "Does the converter upload or store my text?",
+    answer:
+      "The document conversion engine processes your text locally in your browser. It does not require a remote document processing server.",
+  },
+  {
+    question: "Why are some ChatGPT equations not converting correctly?",
+    answer:
+      "Incomplete LaTeX syntax or unsupported mathematical structures may prevent conversion. The original equation remains available as source text for manual editing.",
+  },
+  {
+    question: "Is there a character limit for Word conversion?",
+    answer:
+      "The converter accepts up to 150,000 source characters per document. Performance depends on your device and document complexity.",
+  },
+  {
+    question: "Can I include images from ChatGPT in my Word document?",
+    answer:
+      "Images currently appear as text placeholders. You can download the original images separately and insert them into the exported Word document.",
+  },
+];
+
+
+
+
+export { wordCounterFAQs, characterCounterFAQs, readingTimeFAQs, sentenceCounterFAQs , keywordDensityFAQs, caseConverterFAQs, aiTextCleanerFAQs, syllableCounterFAQs,aitokenCounterFAQs , removeLineBreaksFAQs, textRepeaterFAQs , textCompareFAQs, chatgptToWordFAQs}
