@@ -292,3 +292,4 @@ const howToManageEssayWordCount = `
 <p>Know what your university counts, use any permitted tolerance cautiously, and make sure every section contributes to the assignment. A clear word budget can help turn the word limit into a practical planning tool.</p>
 
 `;
+export default howToManageEssayWordCount;
